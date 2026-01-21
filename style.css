@@ -1,0 +1,103 @@
+/*
+StAuth10244: I Vanshul Vanshul, 000924316 certify that this material is my original work. 
+No other person's work has been used without due acknowledgement. I have not made my work available to anyone else.
+*/
+
+body {
+  background-color: #023020; /* dark green table background */
+  color: white;
+  font-family: "Segoe UI", Arial, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  margin-top: 20px;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.deck {
+  width: 120px;
+  height: 160px;
+  background-color: #222;
+  border-radius: 10px;
+  margin: 20px auto;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  background: linear-gradient(90deg, #000 40%, #0044ff 40%, #0044ff 60%, #000 60%);
+}
+
+.deck:hover {
+  transform: scale(1.03);
+  transition: 0.2s ease;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  background-color: crimson;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background-color: #b30000;
+  transform: translateY(-1px);
+}
+
+.card {
+  display: inline-block;
+  width: 100px;
+  height: 140px;
+  background: white;
+  color: black;
+  border: 3px solid #fff;
+  border-radius: 10px;
+  margin: 8px;
+  font-size: 24px;
+  line-height: 140px;
+  text-align: center;
+  transition: 0.2s;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+}
+
+.card {
+  animation: flipIn 0.4s ease forwards;
+  transform-style: preserve-3d;
+}
+
+@keyframes flipIn {
+  0% {
+    transform: rotateY(90deg);
+    opacity: 0;
+  }
+  100% {
+    transform: rotateY(0deg);
+    opacity: 1;
+  }
+}
+
+
+.card.picked {
+  border-color: gold;
+  box-shadow: 0 0 15px gold;
+  transform: scale(1.05);
+}
+
+p {
+  font-size: 16px;
+  margin-top: 10px;
+  color: #ddd;
+}
